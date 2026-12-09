@@ -1,0 +1,15 @@
+# Dependencies & Virtual Environments
+node_modules/
+ai-service/venv/
+__pycache__/
+*.pyc
+
+# Environment Variables (Secrets)
+.env
+backend/.env
+ai-service/.env
+frontend/.env
+
+# Build Outputs
+frontend/dist/
+.vscode/

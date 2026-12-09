@@ -1,0 +1,154 @@
+.resume-page {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 0 20px 40px;
+  color: #172033;
+}
+
+.resume-hero {
+  padding: 28px 32px;
+  border-radius: 20px;
+  color: #ffffff;
+  background: linear-gradient(125deg, #064e3b, #047857, #10b981);
+  margin-bottom: 20px;
+}
+
+.resume-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #a7f3d0;
+  margin: 0 0 6px;
+}
+
+.resume-hero h1 {
+  margin: 0 0 6px;
+}
+
+.resume-hero p {
+  margin: 0;
+  color: #d1fae5;
+}
+
+.resume-upload-card,
+.resume-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.resume-field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.resume-field label {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.resume-field input[type="text"],
+.resume-field input:not([type="file"]) {
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.resume-upload-card button {
+  padding: 12px 22px;
+  border-radius: 10px;
+  border: none;
+  background: #059669;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.resume-upload-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.resume-score-banner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 18px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.resume-score-banner span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #065f46;
+}
+
+.resume-score-banner h2 {
+  margin: 4px 0 0;
+  font-size: 2rem;
+  color: #047857;
+}
+
+.resume-score-banner p {
+  flex: 1;
+  margin: 0;
+  color: #1f2937;
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.resume-card h3 {
+  margin: 0 0 10px;
+}
+
+.resume-card ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.55;
+}
+
+.resume-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.resume-keywords span {
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.resume-reward {
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.resume-error {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #b91c1c;
+  margin-bottom: 14px;
+}
